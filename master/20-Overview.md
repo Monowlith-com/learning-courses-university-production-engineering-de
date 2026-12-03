@@ -2,9 +2,9 @@
 document_id: university_production_engineering_de:_index
 series_id: university_production_engineering_de:_index
 series_part: 2
-document_version: 1.0.0
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Kursübersicht – Produktionstechnik
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -29,11 +29,13 @@ license: CC BY-NC-SA 4.0 International
 
 ## Zielgruppe und Voraussetzungen {#S1}
 
-Kostenloser Selbstlernkurs auf einführendem Hochschulniveau. Kein akkreditierter Abschluss. Schulmathematik, elementare Mechanik, Werkstoff- und Einheitenverständnis.
+Kostenloser Selbstlernkurs auf Hochschulniveau mit Vertiefungs- und Brückenlektionen. Kein akkreditierter Abschluss. Schulmathematik, elementare Mechanik, Werkstoff- und Einheitenverständnis.
 
 ## Lernziele und Umfang {#S2}
 
-8 Module, 24 Lektionen. Fertigungsverfahren vergleichen, einfache Prozess- und Qualitätskennwerte berechnen sowie eine begründete Fertigungsroute entwerfen.
+11 Module, 30 Lektionen. Fertigungsverfahren vergleichen, einfache Prozess- und Qualitätskennwerte berechnen sowie eine begründete Fertigungsroute entwerfen.
+
+M1–M8 bilden den Grundlagenweg. M9 enthält eine Bachelor-Wahlvertiefung und eine Brücke zur wissenschaftlichen Methodik. M10 vertieft stochastische Produktionssysteme und digitale Fertigungsdaten. M11 ergänzt Kunststoffverarbeitung als Bachelor-Kernstoff (nach M2) und ein vertiefendes Umformmodell für Master-Wahlstoff.
 
 ## Module und Lektionen {#S3}
 
@@ -91,6 +93,21 @@ Kostenloser Selbstlernkurs auf einführendem Hochschulniveau. Kein akkreditierte
 - [M8-L1 – Additive Fertigung und Prozesswahl](30-M08-L01.md)
 - [M8-L2 – Energie, Materialfluss und Nachhaltigkeit](30-M08-L02.md)
 - [M8-L3 – Projekt: Fertigungsroute und Qualitätsplan](30-M08-L03.md)
+
+### M9 – Methoden und Übergang
+
+- [M9-L1 – Fertigungsgerechte Konstruktion und Montage](30-M09-L01.md)
+- [M9-L2 – Versuchsplanung und Wechselwirkungen](30-M09-L02.md)
+
+### M10 – Vertiefung von Produktionssystemen
+
+- [M10-L1 – Warteschlangen und ereignisdiskrete Simulation](30-M10-L01.md)
+- [M10-L2 – Digitaler Faden und rückverfolgbare Fertigungsdaten](30-M10-L02.md)
+
+### M11 – Verfahrensvertiefung
+
+- [M11-L1 – Kunststoffverarbeitung: Spritzgießen, Extrusion und Thermoformen](30-M11-L01.md)
+- [M11-L2 – Umformkräfte, Fließspannung und Modellvalidierung](30-M11-L02.md)
 
 ## Begleitmaterial {#S4}
 

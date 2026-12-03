@@ -1,10 +1,10 @@
 ---
 document_id: university_production_engineering_de:_study_path
 series_id: university_production_engineering_de:_index
-series_part: 27
-document_version: 1.0.0
+series_part: 33
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-02'
+updated: '2026-12-03'
 title: Studienweg – Produktionstechnik
 author: Stephan Kühn
 document_type: Studienweg
@@ -42,9 +42,15 @@ Arbeite in der Modulreihenfolge. Leite zentrale Gleichungen selbst her, notiere 
 7. [Produktionsorganisation](30-M07-L01.md) – Kapazität, Takt und Engpass; Bestände, Durchlaufzeit und Pull; Kosten und Fabriklayout
 8. [Moderne Produktion](30-M08-L01.md) – Additive Fertigung und Prozesswahl; Energie, Materialfluss und Nachhaltigkeit; Projekt: Fertigungsroute und Qualitätsplan
 
+
+9. [Methoden und Übergang](30-M09-L01.md) – Fertigungsgerechte Konstruktion als Wahlvertiefung; Versuchsplanung als Brücke.
+10. [Vertiefung von Produktionssystemen](30-M10-L01.md) – Warteschlangen und Simulation; digitaler Faden als Wahlvertiefung.
+
+11. [Verfahrensvertiefung](30-M11-L01.md) – Kunststoffverarbeitung und Umformkraftmodell. Bearbeite M11-L1 bereits nach M2, M11-L2 nach M9-L2.
+
 ## Abschluss {#S3}
 
-Bearbeite die letzte Projektlektion. Prüfe Modell, Rechnung, Unsicherheit und Grenzen anhand des Bewertungsrasters; speichere Rohdaten und Auswertung nachvollziehbar. Kein formaler Prüfungsnachweis.
+Bearbeite das Grundlagenprojekt [M8-L3](30-M08-L03.md). Prüfe Modell, Rechnung, Unsicherheit und Grenzen anhand des Bewertungsrasters; speichere Rohdaten und Auswertung nachvollziehbar. Für die Vertiefung ergänze den Projektbericht um einen eigenen Versuchsplan (M9-L2), eine Kapazitäts-/Wartezeitanalyse (M10-L1), einen nachvollziehbaren Datensatz (M10-L2) und einen analytischen Modellvergleich (M11-L2). Kein formaler Prüfungsnachweis.
 
 ## Quellen und Rückkehr {#S4}
 
