@@ -2,9 +2,9 @@
 document_id: university_production_engineering_de:_index
 series_id: university_production_engineering_de:_index
 series_part: 2
-document_version: 1.0.2
+document_version: 1.0.4
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Kursübersicht – Produktionstechnik
 author: Stephan Kühn
 document_type: Kursübersicht
@@ -33,7 +33,7 @@ Kostenloser Selbstlernkurs auf Hochschulniveau mit Vertiefungs- und Brückenlekt
 
 ## Lernziele und Umfang {#S2}
 
-11 Module, 30 Lektionen. Fertigungsverfahren vergleichen, einfache Prozess- und Qualitätskennwerte berechnen sowie eine begründete Fertigungsroute entwerfen.
+15 Module, 41 Lektionen. Fertigungsverfahren vergleichen, einfache Prozess- und Qualitätskennwerte berechnen sowie eine begründete Fertigungsroute entwerfen.
 
 M1–M8 bilden den Grundlagenweg. M9 enthält eine Bachelor-Wahlvertiefung und eine Brücke zur wissenschaftlichen Methodik. M10 vertieft stochastische Produktionssysteme und digitale Fertigungsdaten. M11 ergänzt Kunststoffverarbeitung als Bachelor-Kernstoff (nach M2) und ein vertiefendes Umformmodell für Master-Wahlstoff.
 
@@ -108,6 +108,31 @@ M1–M8 bilden den Grundlagenweg. M9 enthält eine Bachelor-Wahlvertiefung und e
 
 - [M11-L1 – Kunststoffverarbeitung: Spritzgießen, Extrusion und Thermoformen](30-M11-L01.md)
 - [M11-L2 – Umformkräfte, Fließspannung und Modellvalidierung](30-M11-L02.md)
+
+### M12 – Planung und Prozessoptimierung
+
+Bearbeite M12-L1 nach M7-L2 als Bachelor-Vertiefung und M12-L2 nach M9-L2 als Master-Wahlvertiefung. Erweitere das Projekt um einen Materialterminplan mit Kapazitätsprüfung oder eine begrenzte Prozessoptimierung samt Bestätigungsversuch.
+
+- [M12-L1 – Materialbedarfsplanung und Rückwärtsterminierung](30-M12-L01.md)
+- [M12-L2 – Antwortflächen und beschränkte Prozessoptimierung](30-M12-L02.md)
+
+### M13 – Präzisions- und Sonderfertigung
+
+- [M13-L1 – Laserbearbeitung: Energieeintrag und Prozesswahl](30-M13-L01.md) – Leistungsdichte und Streckenenergie unterscheiden und die Eignung eines Laserprozesses begründen.
+- [M13-L2 – Mikrofertigung: Lithografie, Schichten und Ätzen](30-M13-L02.md) – Eine lithografische Prozesskette erklären und einen lateralen Ätzfehler abschätzen.
+- [M13-L3 – Thermische Maschinenfehler und Kompensation](30-M13-L03.md) – Eine thermische Längenänderung abschätzen und ein Kompensationsmodell validieren.
+
+### M14 – Produktionslogistik und Fabrikplanung
+
+- [M14-L1 – Reihenfolgeplanung auf Maschinen](30-M14-L01.md) – Zulässige Reihenfolgen im Zweimaschinen-Fließsystem vergleichen und den Makespan berechnen.
+- [M14-L2 – Bestellpolitik und Sicherheitsbestand](30-M14-L02.md) – Meldebestand und Sicherheitsbestand berechnen und Servicegradbegriffe unterscheiden.
+- [M14-L3 – Fabrikplanung mit Transportmatrix und Standortvergleich](30-M14-L03.md) – Zwei Layouts anhand gewichteter Transportdistanzen vergleichen und Nebenbedingungen formulieren.
+
+### M15 – Digitale und vernetzte Produktion
+
+- [M15-L1 – Digitaler Zwilling: Zustandsmodell und Validierung](30-M15-L01.md) – Ein virtuelles Zustandsmodell von einer bloßen Visualisierung unterscheiden und Residuen beurteilen.
+- [M15-L2 – Industrielle Bildverarbeitung und Prüfentscheidungen](30-M15-L02.md) – Eine optische Prüfaufgabe kalibrieren und Fehlannahme sowie Fehlrückweisung unterscheiden.
+- [M15-L3 – Additive Fertigung: Prozessüberwachung und Qualifizierung](30-M15-L03.md) – Prozessindikatoren von Bauteilnachweisen trennen und einen Qualifizierungsplan entwerfen.
 
 ## Begleitmaterial {#S4}
 

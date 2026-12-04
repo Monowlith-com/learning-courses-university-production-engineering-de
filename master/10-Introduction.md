@@ -2,9 +2,9 @@
 document_id: university_production_engineering_de:_introduction
 series_id: university_production_engineering_de:_index
 series_part: 1
-document_version: 1.0.1
+document_version: 1.0.2
 created: '2026-12-02'
-updated: '2026-12-03'
+updated: '2026-12-04'
 title: Einführung – Produktionstechnik
 author: Stephan Kühn
 document_type: Einführung
@@ -48,6 +48,8 @@ Wir nutzen mechanische und thermische Modelle, Rechenbeispiele, Prozessvergleich
 Anwendungen reichen von Einzelteilfertigung bis Serienproduktion. Ein Metallgehäuse kann beispielsweise durch Gießen, spanende Endbearbeitung und eine Maßprüfung entstehen; bei einer Kunststoffabdeckung sind Werkzeuggeometrie, Abkühlung und Verzug wichtig. In einer Fertigungslinie verbinden Materialfluss und Auftragsdaten die Einzelprozesse. Keine Bedien- oder Einstellanweisungen für gefährliche Maschinen; praktische Arbeit erfordert qualifizierte Unterweisung.
 
 Werkstoffwissenschaft und Mechanik erklären Materialverhalten und Lasten, Thermodynamik und Wärmeübertragung die Temperaturentwicklung. Messtechnik, Statistik und Regelungstechnik unterstützen stabile Qualität; Informatik und Betriebswirtschaft helfen bei Planung, Datenintegration und Ressourcenentscheidungen. Die Produktionstechnik verbindet diese Perspektiven auf die Herstellbarkeit. Eine aktuelle Herausforderung ist die konsistente digitale Verbindung von Produktanforderungen, Fertigungsdaten und Prüfung, damit Prozessentscheidungen nachvollziehbar bleiben.
+
+Bearbeite M12-L1 nach M7-L2 als Bachelor-Vertiefung und M12-L2 nach M9-L2 als Master-Wahlvertiefung. Erweitere das Projekt um einen Materialterminplan mit Kapazitätsprüfung oder eine begrenzte Prozessoptimierung samt Bestätigungsversuch.
 
 ## Kursstart {#S6}
 
